@@ -17,11 +17,13 @@
     <li><a href="#about">About</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#certificates">Certificates</a></li>
+    <li><a href="#leetcode">LeetCode</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
   <div class="nav-socials">
     <a href="https://github.com/umeshwarraj" target="_blank" title="GitHub"><img src="assest/github.png" alt="GitHub" class="nav-icon"/></a>
     <a href="https://www.linkedin.com/in/umeshwar-raj-292b4b303/" target="_blank" title="LinkedIn"><img src="assest/linkedin.png" alt="LinkedIn" class="nav-icon"/></a>
+    <a href="https://leetcode.com/u/Umeshwarraj/" target="_blank" title="LeetCode"><i class="fas fa-code" style="font-size:1.1rem;color:var(--muted);transition:color .2s;"></i></a>
     <a href="mailto:rajumeshwar7@gmail.com" title="Email"><img src="assest/email.png" alt="Email" class="nav-icon"/></a>
     <button id="darkToggle" title="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
   </div>
@@ -222,6 +224,34 @@
   </div>
 </section>
 
+<!-- LEETCODE -->
+<section id="leetcode">
+  <div class="section-title">LeetCode Stats</div>
+  <p style="color:var(--muted);margin-bottom:1.5rem;line-height:1.7;">
+    I actively solve Data Structures &amp; Algorithms problems on LeetCode to sharpen my problem-solving skills.
+    Check out my stats below and follow my progress!
+  </p>
+  <div class="leetcode-card">
+    <div class="leetcode-stats">
+      <div class="leethub-badge">
+        <a href="https://leetcode.com/u/Umeshwarraj/" target="_blank" class="leetcode-profile-link">
+          <i class="fas fa-external-link-alt"></i> View Full Profile
+        </a>
+      </div>
+      <div class="leet-total-box">
+        <span class="leet-total-number" id="leetTotal">--</span>
+        <span class="leet-total-label">Total Problems Solved</span>
+      </div>
+    </div>
+    <div class="leet-footer">
+      <button id="leetRefreshBtn" class="leet-refresh-btn" onclick="fetchLeetCodeStats()">
+        <i class="fas fa-sync-alt"></i> Refresh Stats
+      </button>
+      <span class="leet-updated" id="leetUpdated"></span>
+    </div>
+  </div>
+</section>
+
 <!-- CONTACT -->
 <section id="contact">
   <div class="section-title">Contact Me</div>
@@ -252,6 +282,14 @@
       </div>
       <i class="fas fa-arrow-right contact-card-arrow"></i>
     </a>
+    <a class="contact-card" href="https://leetcode.com/u/Umeshwarraj/" target="_blank">
+      <div class="contact-card-icon" style="background: linear-gradient(135deg,#f89f1b,#ffb347);"><i class="fas fa-code" style="font-size:1.3rem;color:#fff;"></i></div>
+      <div class="contact-card-info">
+        <span class="contact-card-label">LeetCode</span>
+        <span class="contact-card-value">leetcode.com/u/Umeshwarraj</span>
+      </div>
+      <i class="fas fa-arrow-right contact-card-arrow"></i>
+    </a>
   </div>
 
 </section>
@@ -260,7 +298,8 @@
 <footer>
   <p>© 2025 <strong>Umeshwar Raj</strong> · Made with·
     <a href="https://github.com/umeshwarraj" target="_blank">GitHub</a> ·
-    <a href="https://www.linkedin.com/in/umeshwar-raj-292b4b303/" target="_blank">LinkedIn</a>
+    <a href="https://www.linkedin.com/in/umeshwar-raj-292b4b303/" target="_blank">LinkedIn</a> ·
+    <a href="https://leetcode.com/u/Umeshwarraj/" target="_blank">LeetCode</a>
   </p>
 </footer>
 
