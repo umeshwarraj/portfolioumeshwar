@@ -51,8 +51,34 @@ if (contactForm) {
   });
 }
 
-// ── SCROLL REVEAL for project cards and cert cards ──
-const revealItems = document.querySelectorAll('.card, .cert-card');
+// ── LEETCODE STATS ──
+async function fetchLeetCodeStats() {
+  const btn = document.getElementById('leetRefreshBtn');
+  const updated = document.getElementById('leetUpdated');
+  const total = document.getElementById('leetTotal');
+
+  // Spinner
+  if (btn) btn.classList.add('spinning');
+
+  try {
+    const res = await fetch('https://alfa-leetcode-api.onrender.com/Umeshwarraj/solved');
+    const data = await res.json();
+    if (data.solvedProblem !== undefined) {
+      total.textContent = data.solvedProblem;
+      const now = new Date();
+      updated.textContent = `Updated: ${now.toLocaleTimeString()}`;
+    }
+  } catch (err) {
+    console.warn('LeetCode stats unavailable, keeping placeholder values.');
+    if (updated) updated.textContent = '⚠️ Update failed — click Refresh';
+  } finally {
+    if (btn) btn.classList.remove('spinning');
+  }
+}
+fetchLeetCodeStats();
+
+// ── SCROLL REVEAL for project cards, cert cards, and leetcode card ──
+const revealItems = document.querySelectorAll('.card, .cert-card, .leetcode-card');
 const observer = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry, i) => {
