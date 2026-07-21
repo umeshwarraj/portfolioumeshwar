@@ -226,6 +226,145 @@ section { padding: 5rem 2.5rem; max-width: 1000px; margin: auto; }
 .cert-preview img { width: 100%; display: block; border-radius: 8px; }
 .cert-preview.open { display: block; }
 
+/* ── LEETCODE SECTION ── */
+#leetcode {
+  padding: 5rem 2.5rem;
+  max-width: 1000px;
+  margin: auto;
+}
+.leetcode-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  align-items: center;
+  transition: box-shadow .25s, transform .25s;
+  opacity: 0;
+  transform: translateY(30px);
+}
+.leetcode-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity .5s ease, transform .5s ease, box-shadow .25s;
+}
+.leetcode-card:hover {
+  box-shadow: 0 10px 30px rgba(108,99,255,.15);
+  transform: translateY(-4px);
+}
+.leetcode-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+.leethub-badge {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  flex-wrap: wrap;
+}
+.leetcode-profile-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .6rem 1.25rem;
+  background: linear-gradient(135deg, #f89f1b, #ffb347);
+  color: #fff;
+  font-weight: 600;
+  font-size: .9rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: opacity .2s, transform .2s;
+}
+.leetcode-profile-link:hover {
+  opacity: .9;
+  transform: translateY(-2px);
+}
+.leet-stats-grid {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+}
+.leet-total-box {
+  background: linear-gradient(135deg, #6c63ff, #a89cff);
+  border: none;
+  border-radius: 16px;
+  padding: 1.75rem;
+  text-align: center;
+  transition: box-shadow .2s, transform .2s;
+}
+.leet-total-box:hover {
+  box-shadow: 0 8px 24px rgba(108,99,255,.3);
+  transform: translateY(-3px);
+}
+.leet-total-number {
+  display: block;
+  font-size: 3rem;
+  font-weight: 800;
+  color: #fff;
+}
+.leet-total-label {
+  display: block;
+  font-size: .85rem;
+  color: rgba(255,255,255,.85);
+  font-weight: 600;
+  margin-top: .25rem;
+  letter-spacing: .5px;
+}
+.leet-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.leet-refresh-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .5rem 1.1rem;
+  background: transparent;
+  border: 2px solid var(--purple);
+  color: var(--purple);
+  font-weight: 600;
+  font-size: .85rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all .2s;
+}
+.leet-refresh-btn:hover {
+  background: var(--purple);
+  color: #fff;
+  transform: translateY(-2px);
+}
+.leet-refresh-btn:active {
+  transform: scale(.96);
+}
+.leet-refresh-btn i {
+  transition: transform .3s;
+}
+.leet-refresh-btn.spinning i {
+  animation: spin .6s linear infinite;
+}
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.leet-updated {
+  font-size: .78rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+/* ── RESPONSIVE LEETCODE ── */
+@media (max-width: 700px) {
+  .leet-total-number {
+    font-size: 2.2rem;
+  }
+}
+
 /* ── CONTACT ── */
 .contact-intro { margin-bottom: 2rem; }
 .contact-intro p { color: var(--muted); font-size: 1rem; line-height: 1.8; }
